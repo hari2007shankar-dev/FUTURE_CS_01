@@ -1,0 +1,37 @@
+# Nmap 7.993 scan initiated Wed Dec 30 16:18:01 2026 as: nmap -sT -sV -p- -oN nmap-all-ports.txt 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.0016s latency).
+Not shown: 65520 closed tcp ports (conn-refused)
+PORT      STATE    SERVICE       VERSION
+80/tcp    open     http          Microsoft IIS httpd 10.0
+135/tcp   open     msrpc         Microsoft Windows RPC
+137/tcp   filtered netbios-ns
+445/tcp   open     microsoft-ds?
+3000/tcp  open     ppp?
+3306/tcp  open     mysql         MySQL 8.0.44
+5040/tcp  open     unknown
+16775/tcp open     unknown
+33060/tcp open     mysqlx        MySQL X protocol listener
+49664/tcp open     unknown
+49665/tcp open     unknown
+49666/tcp open     unknown
+49667/tcp open     unknown
+49668/tcp open     unknown
+49673/tcp open     unknown
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port16775-TCP:V=7.993%I=7%D=12/30%Time=6B34E17C%P=i686-pc-windows-windo
+SF:ws%r(GetRequest,C0,"HTTP/1\.0\x20400\x20Bad\x20Request\r\nContent-Type:
+SF:\x20application/json\r\nContent-Length:\x2093\r\nConnection:\x20close\r
+SF:\n\r\n{\"status\":102,\"statusString\":\"ERROR-BAD-REQUEST\",\"spotifyE
+SF:rror\":0,\"responseSource\":\"Spotify\"}")%r(HTTPOptions,C0,"HTTP/1\.0\
+SF:x20400\x20Bad\x20Request\r\nContent-Type:\x20application/json\r\nConten
+SF:t-Length:\x2093\r\nConnection:\x20close\r\n\r\n{\"status\":102,\"status
+SF:String\":\"ERROR-BAD-REQUEST\",\"spotifyError\":0,\"responseSource\":\"
+SF:Spotify\"}")%r(FourOhFourRequest,C0,"HTTP/1\.0\x20400\x20Bad\x20Request
+SF:\r\nContent-Type:\x20application/json\r\nContent-Length:\x2093\r\nConne
+SF:ction:\x20close\r\n\r\n{\"status\":102,\"statusString\":\"ERROR-BAD-REQ
+SF:UEST\",\"spotifyError\":0,\"responseSource\":\"Spotify\"}");
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Wed Dec 30 16:18:40 2026 -- 1 IP address (1 host up) scanned in 39.53 seconds
